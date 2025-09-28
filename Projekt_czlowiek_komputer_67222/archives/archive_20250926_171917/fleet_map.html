@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_cfe332b8af3520c868b522fa90bfffed {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_cfe332b8af3520c868b522fa90bfffed" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_cfe332b8af3520c868b522fa90bfffed = L.map(
+                "map_cfe332b8af3520c868b522fa90bfffed",
+                {
+                    center: [51.120142, 16.994989],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_cfe332b8af3520c868b522fa90bfffed);
+
+            
+
+        
+    
+            var tile_layer_6bc3aaa6b5d66ebd79090da4b81d2708 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6bc3aaa6b5d66ebd79090da4b81d2708.addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var circle_marker_e19b351fd900a3a533f33aa0946e5f4e = L.circleMarker(
+                [51.120142, 16.994989],
+                {"bubblingMouseEvents": true, "color": "#2563EB", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2563EB", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_138a9c45d28af9d584f8ba9cee842c5a = L.marker(
+                [51.120142, 16.994989],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_07a981bd79cdf759d4c0d026616cf46c = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e1\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_cca7cdc3d6a47ef667122089a0765ee8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5904910e496ff903ef769134723f167b = $(`<div id="html_5904910e496ff903ef769134723f167b" style="width: 100.0%; height: 100.0%;">[A] 1. ul. Legnicka 50, Wrocław</div>`)[0];
+                popup_cca7cdc3d6a47ef667122089a0765ee8.setContent(html_5904910e496ff903ef769134723f167b);
+            
+        
+
+        marker_138a9c45d28af9d584f8ba9cee842c5a.bindPopup(popup_cca7cdc3d6a47ef667122089a0765ee8)
+        ;
+
+        
+    
+    
+                marker_138a9c45d28af9d584f8ba9cee842c5a.setIcon(div_icon_07a981bd79cdf759d4c0d026616cf46c);
+            
+    
+            var circle_marker_36e58148c56440c44d9435843e7d89fd = L.circleMarker(
+                [51.099892, 17.003614],
+                {"bubblingMouseEvents": true, "color": "#2563EB", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2563EB", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_4b967234b4f3d032c0ee6909c4e1a906 = L.marker(
+                [51.099892, 17.003614],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_83a7f873d9ff44f2f0ce6187ac6aa3c0 = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e2\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_95c28a5425adda7978cafd338c1fed85 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b536c15d4d035a5059b76b0b57322c33 = $(`<div id="html_b536c15d4d035a5059b76b0b57322c33" style="width: 100.0%; height: 100.0%;">[A] 2. ul. Grabiszyńska 120, Wrocław</div>`)[0];
+                popup_95c28a5425adda7978cafd338c1fed85.setContent(html_b536c15d4d035a5059b76b0b57322c33);
+            
+        
+
+        marker_4b967234b4f3d032c0ee6909c4e1a906.bindPopup(popup_95c28a5425adda7978cafd338c1fed85)
+        ;
+
+        
+    
+    
+                marker_4b967234b4f3d032c0ee6909c4e1a906.setIcon(div_icon_83a7f873d9ff44f2f0ce6187ac6aa3c0);
+            
+    
+            var circle_marker_5bed3e0dfeca08c01e2044bbc130f7ec = L.circleMarker(
+                [51.092587, 16.98133],
+                {"bubblingMouseEvents": true, "color": "#2563EB", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2563EB", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_2d59ffe47d7843187ff3f5652bc6e5e2 = L.marker(
+                [51.092587, 16.98133],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_c3bde714cfda2c9a86603b546e447484 = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e3\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_142905eec3b40a38a8e5a7921b9516eb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_709e08895b9498f7dea63221a401ad27 = $(`<div id="html_709e08895b9498f7dea63221a401ad27" style="width: 100.0%; height: 100.0%;">[A] 3. ul. Hallera 180, Wrocław</div>`)[0];
+                popup_142905eec3b40a38a8e5a7921b9516eb.setContent(html_709e08895b9498f7dea63221a401ad27);
+            
+        
+
+        marker_2d59ffe47d7843187ff3f5652bc6e5e2.bindPopup(popup_142905eec3b40a38a8e5a7921b9516eb)
+        ;
+
+        
+    
+    
+                marker_2d59ffe47d7843187ff3f5652bc6e5e2.setIcon(div_icon_c3bde714cfda2c9a86603b546e447484);
+            
+    
+            var circle_marker_6f589a55b0d8b4006d80b711a23af462 = L.circleMarker(
+                [51.112271, 16.961278],
+                {"bubblingMouseEvents": true, "color": "#2563EB", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#2563EB", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_3e0fbb6d1792eb1d8350cf3ea32e275c = L.marker(
+                [51.112271, 16.961278],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_c9d04df1cd13085383fdfc68d85bd043 = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e4\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_e44daf3b8d0ea32689d8b3ce1c0d6a4b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d4e1859f11634d05d0b5c23e1ec4fcf = $(`<div id="html_5d4e1859f11634d05d0b5c23e1ec4fcf" style="width: 100.0%; height: 100.0%;">[A] 4. ul. Strzegomska 200, Wrocław</div>`)[0];
+                popup_e44daf3b8d0ea32689d8b3ce1c0d6a4b.setContent(html_5d4e1859f11634d05d0b5c23e1ec4fcf);
+            
+        
+
+        marker_3e0fbb6d1792eb1d8350cf3ea32e275c.bindPopup(popup_e44daf3b8d0ea32689d8b3ce1c0d6a4b)
+        ;
+
+        
+    
+    
+                marker_3e0fbb6d1792eb1d8350cf3ea32e275c.setIcon(div_icon_c9d04df1cd13085383fdfc68d85bd043);
+            
+    
+            var poly_line_e66d7be3edeadd4d2e1a8c0b5c8852d6 = L.polyline(
+                [[51.120142, 16.994989], [51.099892, 17.003614]],
+                {"bubblingMouseEvents": true, "color": "#2563EB", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2563EB", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var poly_line_f492cb2c03e94ba01e4447d637da126a = L.polyline(
+                [[51.099892, 17.003614], [51.092587, 16.98133]],
+                {"bubblingMouseEvents": true, "color": "#2563EB", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2563EB", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var poly_line_c41456f232b56fca04f2b6d56e7ef8b7 = L.polyline(
+                [[51.092587, 16.98133], [51.112271, 16.961278]],
+                {"bubblingMouseEvents": true, "color": "#2563EB", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#2563EB", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var circle_marker_a2f2e4ee05d25235eb24ed5528f653e8 = L.circleMarker(
+                [51.110447, 17.062911],
+                {"bubblingMouseEvents": true, "color": "#10B981", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#10B981", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_a051f96b1145d6de402c38737742c1c5 = L.marker(
+                [51.110447, 17.062911],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_387a7ee2257c78bdf4ecc3c009670429 = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e1\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_7f8e0c751cdf6913f2f626f7fda0ccf4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d2da5994ba4075d3dbed692a5a2a62c5 = $(`<div id="html_d2da5994ba4075d3dbed692a5a2a62c5" style="width: 100.0%; height: 100.0%;">[B] 1. ul. Curie-Skłodowskiej 50, Wrocław</div>`)[0];
+                popup_7f8e0c751cdf6913f2f626f7fda0ccf4.setContent(html_d2da5994ba4075d3dbed692a5a2a62c5);
+            
+        
+
+        marker_a051f96b1145d6de402c38737742c1c5.bindPopup(popup_7f8e0c751cdf6913f2f626f7fda0ccf4)
+        ;
+
+        
+    
+    
+                marker_a051f96b1145d6de402c38737742c1c5.setIcon(div_icon_387a7ee2257c78bdf4ecc3c009670429);
+            
+    
+            var circle_marker_900266af890844607b346b33751516d3 = L.circleMarker(
+                [51.117269, 17.047573],
+                {"bubblingMouseEvents": true, "color": "#10B981", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#10B981", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_97cc9234f97f01892ebc6feb984b299d = L.marker(
+                [51.117269, 17.047573],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_175eca3140166c166c6bced2b31878ee = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e2\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_5c26c241f0fdfa9ad181b745e775e06e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_21b44a0b86e3bebac858a148eb3a16d3 = $(`<div id="html_21b44a0b86e3bebac858a148eb3a16d3" style="width: 100.0%; height: 100.0%;">[B] 2. ul. Sienkiewicza 30, Wrocław</div>`)[0];
+                popup_5c26c241f0fdfa9ad181b745e775e06e.setContent(html_21b44a0b86e3bebac858a148eb3a16d3);
+            
+        
+
+        marker_97cc9234f97f01892ebc6feb984b299d.bindPopup(popup_5c26c241f0fdfa9ad181b745e775e06e)
+        ;
+
+        
+    
+    
+                marker_97cc9234f97f01892ebc6feb984b299d.setIcon(div_icon_175eca3140166c166c6bced2b31878ee);
+            
+    
+            var circle_marker_a1b137151152ae1efbc5ac72b7e874c5 = L.circleMarker(
+                [51.121993, 17.043459],
+                {"bubblingMouseEvents": true, "color": "#10B981", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#10B981", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_c66adb3c83580e5c4008b81fb82b7348 = L.marker(
+                [51.121993, 17.043459],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_3b0d76f2982b1d05fda7c8b429feddd3 = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e3\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_a7bc20a522af6ab308a3a6848ed6aede = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a76becf1832138e58ce0634f3a73a3a = $(`<div id="html_9a76becf1832138e58ce0634f3a73a3a" style="width: 100.0%; height: 100.0%;">[B] 3. ul. Jedności Narodowej 100, Wrocław</div>`)[0];
+                popup_a7bc20a522af6ab308a3a6848ed6aede.setContent(html_9a76becf1832138e58ce0634f3a73a3a);
+            
+        
+
+        marker_c66adb3c83580e5c4008b81fb82b7348.bindPopup(popup_a7bc20a522af6ab308a3a6848ed6aede)
+        ;
+
+        
+    
+    
+                marker_c66adb3c83580e5c4008b81fb82b7348.setIcon(div_icon_3b0d76f2982b1d05fda7c8b429feddd3);
+            
+    
+            var circle_marker_4f7189651236cc8e5835f4a9c8375843 = L.circleMarker(
+                [51.132208, 17.065322],
+                {"bubblingMouseEvents": true, "color": "#10B981", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#10B981", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_414f4c5d0ca00bbca8ec2d67fc74750c = L.marker(
+                [51.132208, 17.065322],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_5cdd01e58e404e55f0926ee583a6f5b3 = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e4\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_c2dd3d60eb35bd9b71e938aff77ff2c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34ce944dab5cce20a659f9f348d10ed7 = $(`<div id="html_34ce944dab5cce20a659f9f348d10ed7" style="width: 100.0%; height: 100.0%;">[B] 4. al. Kromera 21, Wrocław</div>`)[0];
+                popup_c2dd3d60eb35bd9b71e938aff77ff2c3.setContent(html_34ce944dab5cce20a659f9f348d10ed7);
+            
+        
+
+        marker_414f4c5d0ca00bbca8ec2d67fc74750c.bindPopup(popup_c2dd3d60eb35bd9b71e938aff77ff2c3)
+        ;
+
+        
+    
+    
+                marker_414f4c5d0ca00bbca8ec2d67fc74750c.setIcon(div_icon_5cdd01e58e404e55f0926ee583a6f5b3);
+            
+    
+            var circle_marker_ac4f2f08090bc0fc9416b0943ebf1a93 = L.circleMarker(
+                [51.151624, 17.043679],
+                {"bubblingMouseEvents": true, "color": "#10B981", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#10B981", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_5dd3c3d129868153562398fb89771fd4 = L.marker(
+                [51.151624, 17.043679],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_26fa3280f587236e72e8a297e558af33 = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e5\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_c92b5b20b106ffd6a5f5df2ea9b35461 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da884b153b8f48b26d7e018bb55d2f1a = $(`<div id="html_da884b153b8f48b26d7e018bb55d2f1a" style="width: 100.0%; height: 100.0%;">[B] 5. ul. Kamieńskiego 145, Wrocław</div>`)[0];
+                popup_c92b5b20b106ffd6a5f5df2ea9b35461.setContent(html_da884b153b8f48b26d7e018bb55d2f1a);
+            
+        
+
+        marker_5dd3c3d129868153562398fb89771fd4.bindPopup(popup_c92b5b20b106ffd6a5f5df2ea9b35461)
+        ;
+
+        
+    
+    
+                marker_5dd3c3d129868153562398fb89771fd4.setIcon(div_icon_26fa3280f587236e72e8a297e558af33);
+            
+    
+            var poly_line_3c6d7919cfb5f6ebc58e4a437429e7c3 = L.polyline(
+                [[51.110447, 17.062911], [51.117269, 17.047573]],
+                {"bubblingMouseEvents": true, "color": "#10B981", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#10B981", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var poly_line_e250cc49bbb0e226695f9102babbf74b = L.polyline(
+                [[51.117269, 17.047573], [51.121993, 17.043459]],
+                {"bubblingMouseEvents": true, "color": "#10B981", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#10B981", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var poly_line_ec160eb20ae5df20de6680b1d02efa3e = L.polyline(
+                [[51.121993, 17.043459], [51.132208, 17.065322]],
+                {"bubblingMouseEvents": true, "color": "#10B981", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#10B981", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var poly_line_9373b9f1fad6de789e85eda2dae35564 = L.polyline(
+                [[51.132208, 17.065322], [51.151624, 17.043679]],
+                {"bubblingMouseEvents": true, "color": "#10B981", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#10B981", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var circle_marker_0021018921e84534892f66b51bd94331 = L.circleMarker(
+                [51.105538, 17.022051],
+                {"bubblingMouseEvents": true, "color": "#F59E0B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F59E0B", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_532beda18625f3442fe30c2da45bf426 = L.marker(
+                [51.105538, 17.022051],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_b6485596a4f0c344aaa5d2334ea122c0 = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e1\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_787c82d9e9456f3b66920745eb8a1851 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0304d2d80526e7f32de862dba54cdad8 = $(`<div id="html_0304d2d80526e7f32de862dba54cdad8" style="width: 100.0%; height: 100.0%;">[C] 1. ul. Piłsudskiego 10, Wrocław</div>`)[0];
+                popup_787c82d9e9456f3b66920745eb8a1851.setContent(html_0304d2d80526e7f32de862dba54cdad8);
+            
+        
+
+        marker_532beda18625f3442fe30c2da45bf426.bindPopup(popup_787c82d9e9456f3b66920745eb8a1851)
+        ;
+
+        
+    
+    
+                marker_532beda18625f3442fe30c2da45bf426.setIcon(div_icon_b6485596a4f0c344aaa5d2334ea122c0);
+            
+    
+            var circle_marker_68a9e77a0bdeb831e7db021f7eb42c32 = L.circleMarker(
+                [51.107381, 17.025636],
+                {"bubblingMouseEvents": true, "color": "#F59E0B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F59E0B", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_f80cfe20d901faf50dc3ec7f22620c25 = L.marker(
+                [51.107381, 17.025636],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_2938aa55e669952bbe95261233448ff6 = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e2\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_76c6f81d0f977aa44892e078eed793bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a633c71a8dd2665db7fff6238f58e8a = $(`<div id="html_3a633c71a8dd2665db7fff6238f58e8a" style="width: 100.0%; height: 100.0%;">[C] 2. ul. Krupnicza 14, Wrocław</div>`)[0];
+                popup_76c6f81d0f977aa44892e078eed793bf.setContent(html_3a633c71a8dd2665db7fff6238f58e8a);
+            
+        
+
+        marker_f80cfe20d901faf50dc3ec7f22620c25.bindPopup(popup_76c6f81d0f977aa44892e078eed793bf)
+        ;
+
+        
+    
+    
+                marker_f80cfe20d901faf50dc3ec7f22620c25.setIcon(div_icon_2938aa55e669952bbe95261233448ff6);
+            
+    
+            var circle_marker_6ab49b1e0c04466f110194730ce158dd = L.circleMarker(
+                [51.110918, 17.030625],
+                {"bubblingMouseEvents": true, "color": "#F59E0B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F59E0B", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_117926aa5e0325d326308880598dd6dc = L.marker(
+                [51.110918, 17.030625],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_4f26eb109a84a5a427d5a97a5a92f343 = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e3\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_986d3b8ab004d8eb19fe92ebea03f7b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d328fafb27a8d28afbe59dff6681371d = $(`<div id="html_d328fafb27a8d28afbe59dff6681371d" style="width: 100.0%; height: 100.0%;">[C] 3. Rynek 1, Wrocław</div>`)[0];
+                popup_986d3b8ab004d8eb19fe92ebea03f7b7.setContent(html_d328fafb27a8d28afbe59dff6681371d);
+            
+        
+
+        marker_117926aa5e0325d326308880598dd6dc.bindPopup(popup_986d3b8ab004d8eb19fe92ebea03f7b7)
+        ;
+
+        
+    
+    
+                marker_117926aa5e0325d326308880598dd6dc.setIcon(div_icon_4f26eb109a84a5a427d5a97a5a92f343);
+            
+    
+            var circle_marker_b74252ef5fc495235f1ec71d623b5e38 = L.circleMarker(
+                [51.108515, 17.03457],
+                {"bubblingMouseEvents": true, "color": "#F59E0B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F59E0B", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_a2aff6d3dc5c1bc209a954c2ee325179 = L.marker(
+                [51.108515, 17.03457],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_67db9664e6dd45be639fa620650982b2 = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e4\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_799871ea0bc4c85aa64776ea46db8d62 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f418bed67e2b908e0065498dcaa90bfb = $(`<div id="html_f418bed67e2b908e0065498dcaa90bfb" style="width: 100.0%; height: 100.0%;">[C] 4. ul. Oławska 9, Wrocław</div>`)[0];
+                popup_799871ea0bc4c85aa64776ea46db8d62.setContent(html_f418bed67e2b908e0065498dcaa90bfb);
+            
+        
+
+        marker_a2aff6d3dc5c1bc209a954c2ee325179.bindPopup(popup_799871ea0bc4c85aa64776ea46db8d62)
+        ;
+
+        
+    
+    
+                marker_a2aff6d3dc5c1bc209a954c2ee325179.setIcon(div_icon_67db9664e6dd45be639fa620650982b2);
+            
+    
+            var circle_marker_b1ccf8f7c0dd8f5bee5753286f54c63e = L.circleMarker(
+                [51.106738, 17.032075],
+                {"bubblingMouseEvents": true, "color": "#F59E0B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F59E0B", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_0d1a405e870da964cf78e9a74cd1d864 = L.marker(
+                [51.106738, 17.032075],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_6e0819c4655ca51c06636f3bb55ca25c = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e5\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_2f398f1a6cd12e627c062037cfdf6166 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d1ef6b707f174d090008062a05ec78a = $(`<div id="html_8d1ef6b707f174d090008062a05ec78a" style="width: 100.0%; height: 100.0%;">[C] 5. ul. Świdnicka 20, Wrocław</div>`)[0];
+                popup_2f398f1a6cd12e627c062037cfdf6166.setContent(html_8d1ef6b707f174d090008062a05ec78a);
+            
+        
+
+        marker_0d1a405e870da964cf78e9a74cd1d864.bindPopup(popup_2f398f1a6cd12e627c062037cfdf6166)
+        ;
+
+        
+    
+    
+                marker_0d1a405e870da964cf78e9a74cd1d864.setIcon(div_icon_6e0819c4655ca51c06636f3bb55ca25c);
+            
+    
+            var circle_marker_3b8b86d41eef74a4afb48f5669869425 = L.circleMarker(
+                [51.094608, 17.019964],
+                {"bubblingMouseEvents": true, "color": "#F59E0B", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#F59E0B", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var marker_8d03939b40e1bf9289f36c898b5ca31f = L.marker(
+                [51.094608, 17.019964],
+                {
+}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var div_icon_3d4bf510822f2d756cd55a8f7441a17c = L.divIcon({
+  "html": "\u003cdiv style=\"display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:999px;background:#fff;border:1px solid #E5E7EB;font-size:11px;font-weight:700;color:#111;\"\u003e6\u003c/div\u003e",
+  "iconSize": [28, 28],
+  "iconAnchor": [14, 14],
+  "className": "empty",
+});
+        
+    
+        var popup_3e9c4229f8946938bdf61ee75c3ff254 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_762dda5e63f55fe8bd262b62ae7fa95b = $(`<div id="html_762dda5e63f55fe8bd262b62ae7fa95b" style="width: 100.0%; height: 100.0%;">[C] 6. ul. Powstańców Śląskich 95, Wrocław</div>`)[0];
+                popup_3e9c4229f8946938bdf61ee75c3ff254.setContent(html_762dda5e63f55fe8bd262b62ae7fa95b);
+            
+        
+
+        marker_8d03939b40e1bf9289f36c898b5ca31f.bindPopup(popup_3e9c4229f8946938bdf61ee75c3ff254)
+        ;
+
+        
+    
+    
+                marker_8d03939b40e1bf9289f36c898b5ca31f.setIcon(div_icon_3d4bf510822f2d756cd55a8f7441a17c);
+            
+    
+            var poly_line_1a03704dcf31d7ab16f16b82f3abef30 = L.polyline(
+                [[51.105538, 17.022051], [51.107381, 17.025636]],
+                {"bubblingMouseEvents": true, "color": "#F59E0B", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#F59E0B", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var poly_line_837b698105a206711f58c76e1827f2d8 = L.polyline(
+                [[51.107381, 17.025636], [51.110918, 17.030625]],
+                {"bubblingMouseEvents": true, "color": "#F59E0B", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#F59E0B", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var poly_line_e5c445672ce2dfe942d77d40b56b7180 = L.polyline(
+                [[51.110918, 17.030625], [51.108515, 17.03457]],
+                {"bubblingMouseEvents": true, "color": "#F59E0B", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#F59E0B", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var poly_line_0902d0dc127a5f522210622b0d28f57d = L.polyline(
+                [[51.108515, 17.03457], [51.106738, 17.032075]],
+                {"bubblingMouseEvents": true, "color": "#F59E0B", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#F59E0B", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+    
+            var poly_line_32b87bb17ad805d47a3f7baf44386249 = L.polyline(
+                [[51.106738, 17.032075], [51.094608, 17.019964]],
+                {"bubblingMouseEvents": true, "color": "#F59E0B", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#F59E0B", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.85, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_cfe332b8af3520c868b522fa90bfffed);
+        
+</script>
+</html>

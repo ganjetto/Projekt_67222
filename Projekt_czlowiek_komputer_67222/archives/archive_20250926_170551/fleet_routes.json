@@ -1,0 +1,58 @@
+{
+  "A": [
+    {
+      "#": 1,
+      "Address": "ul. Grunwaldzka 88, Gdańsk, Polska",
+      "Coordinates": "54.377809, 18.607022"
+    },
+    {
+      "#": 2,
+      "Address": "ul. Wojska Polskiego 5, Poznań, Polska",
+      "Coordinates": "52.424340, 16.908009"
+    },
+    {
+      "#": 3,
+      "Address": "ul. Sienkiewicza 30, Szczecin, Polska",
+      "Coordinates": "53.439877, 14.522925"
+    }
+  ],
+  "B": [
+    {
+      "#": 1,
+      "Address": "ul. Długa 12, Kraków, Polska",
+      "Coordinates": "50.067168, 19.938555"
+    },
+    {
+      "#": 2,
+      "Address": "ul. Dworcowa 7, Katowice, Polska",
+      "Coordinates": "50.257731, 19.022459"
+    },
+    {
+      "#": 3,
+      "Address": "ul. Świdnicka 20, Wrocław, Polska",
+      "Coordinates": "51.106738, 17.032075"
+    },
+    {
+      "#": 4,
+      "Address": "ul. Piotrkowska 45, Łódź, Polska",
+      "Coordinates": "51.770806, 19.455738"
+    }
+  ],
+  "C": [
+    {
+      "#": 1,
+      "Address": "ul. Marszałkowska 1, Warszawa, Polska",
+      "Coordinates": "52.214291, 21.020957"
+    },
+    {
+      "#": 2,
+      "Address": "ul. Puławska 100, Warszawa, Polska",
+      "Coordinates": "52.196162, 21.023768"
+    },
+    {
+      "#": 3,
+      "Address": "ul. Krakowska 15, Lublin, Polska",
+      "Coordinates": "51.320858, 21.942988"
+    }
+  ]
+}

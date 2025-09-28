@@ -1,0 +1,11 @@
+Order ID,Customer Name,Address,Order Value,Latitude,Longitude,Coordinates
+101,Jan Kowalski,"ul. Marszałkowska 1, Warszawa, Polska",250.5,52.21429149999999,21.0209573,"52.214291, 21.020957"
+102,Anna Nowak,"ul. Długa 12, Kraków, Polska",125.0,50.067168,19.9385555,"50.067168, 19.938555"
+103,Piotr Zielinski,"ul. Piotrkowska 45, Łódź, Polska",300.0,51.7708058,19.4557377,"51.770806, 19.455738"
+104,Maria Lewandowska,"ul. Grunwaldzka 88, Gdańsk, Polska",180.75,54.3778095,18.6070219,"54.377809, 18.607022"
+105,Krzysztof Nowak,"ul. Świdnicka 20, Wrocław, Polska",220.0,51.1067376,17.0320754,"51.106738, 17.032075"
+106,Agnieszka Malinowska,"ul. Wojska Polskiego 5, Poznań, Polska",199.99,52.4243396,16.9080092,"52.424340, 16.908009"
+107,Tomasz Wiśniewski,"ul. Puławska 100, Warszawa, Polska",275.4,52.1961622,21.0237682,"52.196162, 21.023768"
+108,Barbara Kaczmarek,"ul. Dworcowa 7, Katowice, Polska",310.25,50.257731,19.022459,"50.257731, 19.022459"
+109,Łukasz Jankowski,"ul. Krakowska 15, Lublin, Polska",150.6,51.3208575,21.9429883,"51.320858, 21.942988"
+110,Magdalena Dąbrowska,"ul. Sienkiewicza 30, Szczecin, Polska",290.9,53.4398773,14.5229251,"53.439877, 14.522925"

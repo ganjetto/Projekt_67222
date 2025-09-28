@@ -1,0 +1,11 @@
+time,user,role,route,event,point,address
+2025-09-26T17:05:07.335445,admin,Dispozytor,A,done,1,"ul. Grunwaldzka 88, Gdańsk, Polska"
+2025-09-26T17:05:07.511555,admin,Dispozytor,A,done,2,"ul. Wojska Polskiego 5, Poznań, Polska"
+2025-09-26T17:05:07.641030,admin,Dispozytor,A,done,3,"ul. Sienkiewicza 30, Szczecin, Polska"
+2025-09-26T17:05:09.723319,admin,Dispozytor,B,done,1,"ul. Długa 12, Kraków, Polska"
+2025-09-26T17:05:09.874362,admin,Dispozytor,B,done,2,"ul. Dworcowa 7, Katowice, Polska"
+2025-09-26T17:05:10.044959,admin,Dispozytor,B,done,3,"ul. Świdnicka 20, Wrocław, Polska"
+2025-09-26T17:05:10.190982,admin,Dispozytor,B,done,4,"ul. Piotrkowska 45, Łódź, Polska"
+2025-09-26T17:05:12.746935,admin,Dispozytor,C,done,1,"ul. Marszałkowska 1, Warszawa, Polska"
+2025-09-26T17:05:12.911934,admin,Dispozytor,C,done,2,"ul. Puławska 100, Warszawa, Polska"
+2025-09-26T17:05:13.032943,admin,Dispozytor,C,done,3,"ul. Krakowska 15, Lublin, Polska"

@@ -1,0 +1,78 @@
+{
+  "A": [
+    {
+      "#": 1,
+      "Address": "ul. Hallera 180, Wrocław",
+      "Coordinates": "51.092587, 16.981330"
+    },
+    {
+      "#": 2,
+      "Address": "ul. Strzegomska 200, Wrocław",
+      "Coordinates": "51.112271, 16.961278"
+    }
+  ],
+  "B": [
+    {
+      "#": 1,
+      "Address": "ul. Curie-Skłodowskiej 50, Wrocław",
+      "Coordinates": "51.110447, 17.062911"
+    },
+    {
+      "#": 2,
+      "Address": "ul. Sienkiewicza 30, Wrocław",
+      "Coordinates": "51.117269, 17.047573"
+    },
+    {
+      "#": 3,
+      "Address": "ul. Jedności Narodowej 100, Wrocław",
+      "Coordinates": "51.121993, 17.043459"
+    },
+    {
+      "#": 4,
+      "Address": "al. Kromera 21, Wrocław",
+      "Coordinates": "51.132208, 17.065322"
+    },
+    {
+      "#": 5,
+      "Address": "ul. Kamieńskiego 145, Wrocław",
+      "Coordinates": "51.151624, 17.043679"
+    }
+  ],
+  "C": [
+    {
+      "#": 1,
+      "Address": "ul. Piłsudskiego 10, Wrocław",
+      "Coordinates": "51.105538, 17.022051"
+    },
+    {
+      "#": 2,
+      "Address": "ul. Świdnicka 20, Wrocław",
+      "Coordinates": "51.106738, 17.032075"
+    },
+    {
+      "#": 3,
+      "Address": "ul. Oławska 9, Wrocław",
+      "Coordinates": "51.108515, 17.034570"
+    },
+    {
+      "#": 4,
+      "Address": "Rynek 1, Wrocław",
+      "Coordinates": "51.110918, 17.030625"
+    },
+    {
+      "#": 5,
+      "Address": "ul. Powstańców Śląskich 95, Wrocław",
+      "Coordinates": "51.094608, 17.019964"
+    },
+    {
+      "#": 6,
+      "Address": "ul. Grabiszyńska 120, Wrocław",
+      "Coordinates": "51.099892, 17.003614"
+    },
+    {
+      "#": 7,
+      "Address": "ul. Legnicka 50, Wrocław",
+      "Coordinates": "51.120142, 16.994989"
+    }
+  ]
+}
